@@ -128,7 +128,7 @@ The results illustrate the **bias–variance decomposition** clearly:
 
 ## Final Recommendation  
 
-**Best Model:** 🏆 **Stacking Regressor**  
+**Best Model: Stacking Regressor**  
 - Achieved the lowest RMSE (**62.997**)  
 - Effectively balanced bias and variance through meta-learning  
 - Demonstrated consistent and robust predictive performance  
